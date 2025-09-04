@@ -42,5 +42,4 @@ Mit diesem Projekt wollte ich:
 <img width="400" height="400" alt="finalSelect" src="https://github.com/user-attachments/assets/18622429-c432-4458-b1e7-10eac6fc4622" />
 <img width="400" height="400" alt="hud_cat_final" src="https://github.com/user-attachments/assets/823a5cb3-0db2-4b27-bfa3-6fe965fe47b1" />
 <img width="400" height="400" alt="pet-name" src="https://github.com/user-attachments/assets/6d84b292-a282-49a2-af4d-a579f4251a9b" />
-
-
+<img width="400" height="400" alt="Screenshot 2025-06-24 101518" src="https://github.com/user-attachments/assets/7d0592e7-24ff-4487-9c15-f8cf7a3f7222" />
